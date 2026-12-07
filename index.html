@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truck Dispatch — booking and dispatch for NZ quarries and cartage firms</title>
+<meta name="description" content="Booking and dispatch for NZ quarries, cartage firms and bulk-material yards. Take the order once, the truck plan builds itself, drivers tick off loads on their phone. Free 3-week pilot.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2B705' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 16V7h11v9'/%3E%3Cpath d='M14 10h4l3 3v3h-7'/%3E%3Ccircle cx='7' cy='17.5' r='1.8'/%3E%3Ccircle cx='17' cy='17.5' r='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F5F3EE;color:#1C1F22;font-family:Barlow,system-ui,sans-serif;font-size:18px;line-height:1.55}
+a{color:#1C1F22}a:hover{color:#000}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.cond{font-family:'Barlow Condensed',sans-serif;font-weight:800}
+h1,h2,h3{margin:0}
+h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:44px;line-height:1.1}
+p{margin:0}
+.dark{background:#1C1F22;color:#F5F3EE}
+.muted{color:#4A4F54}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:14px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn-accent{background:#F2B705;color:#1C1F22}.btn-accent:hover{background:#FFC928;color:#1C1F22}
+.btn-ghost{color:#F5F3EE;border:2px solid #5A6066}.btn-ghost:hover{color:#fff;border-color:#8A8F94}
+.btn-dark{background:#1C1F22;color:#F5F3EE}.btn-dark:hover{color:#fff;background:#000}
+.btn-line{border:2px solid #1C1F22;color:#1C1F22}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card p{color:#4A4F54;font-size:17px}
+.row{display:grid;grid-template-columns:58px minmax(0,1fr) 56px 82px;gap:10px;align-items:center;background:#fff;border-radius:6px;padding:10px 12px}
+.tag{font-weight:600;font-size:13px;text-align:center;border-radius:4px;padding:3px 0}
+.feature{display:flex;gap:14px}
+.feature h3{margin:0 0 4px;font-size:20px}
+.feature p{color:#4A4F54;font-size:17px}
+.step{border:2px solid #3A3F44;border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.step p{color:#C9CDD1;font-size:17px}
+section{padding:80px 0}
+@media (max-width:640px){
+  h1{font-size:44px!important}
+  h2{font-size:34px}
+  section{padding:56px 0}
+  .row{grid-template-columns:48px minmax(0,1fr) 44px 70px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="dark">
+  <div class="wrap" style="padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <a href="#top" style="display:flex;align-items:center;gap:10px;color:#F5F3EE;text-decoration:none">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F2B705" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V7h11v9"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+      <span class="cond" style="font-size:26px;letter-spacing:.5px">TRUCK DISPATCH</span>
+    </a>
+    <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:500;font-size:16px">
+      <a href="#how" style="color:#E4E6E8;text-decoration:none;padding:10px 0">How it works</a>
+      <a href="#about" style="color:#E4E6E8;text-decoration:none;padding:10px 0">About</a>
+      <a href="#pilot" style="color:#E4E6E8;text-decoration:none;padding:10px 0">Free pilot</a>
+      <a href="#contact" style="color:#E4E6E8;text-decoration:none;padding:10px 0">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="top" class="dark" style="padding:56px 0 80px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+    <div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:22px">
+      <p style="font-weight:600;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#F2B705">For NZ quarries and cartage firms</p>
+      <h1 class="cond" style="font-size:64px;line-height:1.02;letter-spacing:.2px">Take the order once.<br>The trucks plan themselves.</h1>
+      <p style="font-size:20px;color:#C9CDD1;max-width:560px">Your office books the job, the truck plan builds itself, drivers tick off loads on their phone, and the day's tonnes report is ready when the last truck gets home. Built by someone who's run a plant.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:6px">
+        <a class="btn btn-accent" href="https://aggregate-dispatch-demo.netlify.app">Try the live demo</a>
+        <a class="btn btn-ghost" href="#contact">Book a free 3-week pilot</a>
+      </div>
+    </div>
+
+    <figure style="flex:1 1 420px;min-width:0;margin:0;background:#F5F3EE;color:#1C1F22;border-radius:10px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
+        <span class="cond" style="font-weight:700;font-size:24px">Tuesday run sheet</span>
+        <span style="font-size:14px;color:#5A5F64">Sample data</span>
+      </div>
+      <div style="margin-top:14px;display:flex;flex-direction:column;gap:8px;font-size:15px">
+        <div class="row"><b>06:30</b><span>T&amp;T 1 · AP40 → Kerr Rd subdivision</span><span>28 t</span><span class="tag" style="background:#DCEFE2;color:#1E5631">Tipped</span></div>
+        <div class="row"><b>07:05</b><span>6-wheeler 2 · GAP20 → Main St farm track</span><span>12 t</span><span class="tag" style="background:#FCEBC7;color:#6B4A00">Loaded</span></div>
+        <div class="row"><b>07:40</b><span>T&amp;T 2 · Drainage metal → Hill Rd</span><span>27 t</span><span class="tag" style="background:#E4E6E8;color:#3A3F44">Planned</span></div>
+        <div class="row"><b>08:15</b><span>Subbie T&amp;T · AP65 → Rail trail carpark</span><span>28 t</span><span class="tag" style="background:#E4E6E8;color:#3A3F44">Planned</span></div>
+      </div>
+      <div style="margin-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;color:#5A5F64">
+        <span>PO check: 1 job missing a PO</span><span>Last truck home: 4:20 pm</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:720px">
+      <h2>From phone call to tonnes report, in four steps</h2>
+      <p class="muted">No more whiteboards, no more retyping the same order in three places, and no chasing drivers for dockets at the end of the day.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><span class="cond" style="font-size:40px;line-height:1">01</span><h3 style="font-size:21px">Book it once</h3><p>The office enters the customer, product, tonnes, site and time window. PO numbers are checked as you go.</p></div>
+      <div class="card"><span class="cond" style="font-size:40px;line-height:1">02</span><h3 style="font-size:21px">The truck plan builds itself</h3><p>Loads are spread across your truck and trailers and 6-wheelers, with loader queues, tight-access sites and driver breaks allowed for. Subbies only go on when they save real time.</p></div>
+      <div class="card"><span class="cond" style="font-size:40px;line-height:1">03</span><h3 style="font-size:21px">Drivers tick off loads</h3><p>Big buttons on the phone in the cab: tap when it's loaded, tap when it's tipped. The office sees progress as it happens.</p></div>
+      <div class="card"><span class="cond" style="font-size:40px;line-height:1">04</span><h3 style="font-size:21px">End-of-day report</h3><p>Tonnes by product, customer and truck, ready to copy into Excel. The run sheet copies out as plain text too.</p></div>
+    </div>
+    <div style="background:#E4E1D9;border-radius:10px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">
+      <div style="max-width:620px"><h3 style="font-size:24px;margin-bottom:6px">See it for yourself</h3><p class="muted">The demo runs in your browser with sample orders and trucks. Nothing to sign up for.</p></div>
+      <a class="btn btn-dark" href="https://aggregate-dispatch-demo.netlify.app">Open the live demo</a>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+    <h2 style="max-width:720px">Made for small NZ firms, not big overseas fleets</h2>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 36px">
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div><h3>Local, in-person setup</h3><p>I come to your yard, set it up around how you already work, and show the office and drivers how to use it.</p></div>
+      </div>
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10.5 18h3"/></svg>
+        <div><h3>Works on any phone</h3><p>Nothing for drivers to install. It runs in the browser on whatever phone they've got.</p></div>
+      </div>
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="1.5"/><path d="M6 14h12v7H6z"/></svg>
+        <div><h3>A paper backup, always</h3><p>Coming before the first pilot: tomorrow's orders and truck list emailed as a PDF each evening and early morning, plus a one-tap print of today's run sheet.</p></div>
+      </div>
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        <div><h3>Priced for a small yard</h3><p>A one-off setup fee and a monthly subscription, aimed at family quarries, cartage firms and bulk-material yards with 10–40 trucks.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap" style="max-width:860px;display:flex;flex-direction:column;gap:16px">
+    <p style="font-weight:600;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#5A5F64">Who's behind it</p>
+    <h2>Built by a plant operator, not a software company</h2>
+    <p style="color:#3A3F44">I'm Jeremy Olson, based in Waihi. I spent 10 years at Firth Industries in Waihi and Katikati as a batcher, driver and plant supervisor, running 5 staff and 5 trucks, then 10 years driving trucks at 0800 Movers. I built a planning tool for our plant that my manager shared with the supervisors at five Bay of Plenty plants.</p>
+    <p style="color:#3A3F44">I know what a bad morning looks like: a phone that won't stop, a PO that doesn't match, and trucks queued at the loader. Truck Dispatch is the tool I wanted back then.</p>
+  </div>
+</section>
+
+<section id="pilot" class="dark">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:720px">
+      <h2>Try it free for 3 weeks</h2>
+      <p style="color:#C9CDD1">Run it on your real orders and see if it saves you time. If it doesn't suit, you walk away.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+      <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">WEEK 0</span><h3 style="font-size:21px">Set up on site</h3><p>I load in your products, trucks, sites and customers, and walk your office and drivers through it.</p></div>
+      <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">WEEKS 1–3</span><h3 style="font-size:21px">Use it every day</h3><p>Book, plan and run your real days on it. I'm a phone call away and make tweaks as you go.</p></div>
+      <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">AFTER</span><h3 style="font-size:21px">Keep it, or don't</h3><p>If it's earning its keep, it's a one-off setup fee plus a monthly subscription. Call or email and I'll give you a price for your yard.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap" style="max-width:860px;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
+    <h2 style="font-size:48px">Have a yarn about your yard</h2>
+    <p class="muted" style="max-width:600px">Call or email and I'll come out, have a look at how you book and run trucks now, and show you the demo on your own orders.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:8px">
+      <a class="btn btn-dark" href="tel:+64272319320">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>027 231 9320</a>
+      <a class="btn btn-line" href="mailto:jeremy@truckdispatch.co.nz">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>jeremy@truckdispatch.co.nz</a>
+    </div>
+    <p style="color:#5A5F64;font-size:16px">Jeremy Olson · Waihi, Hauraki · Serving the Waikato and Bay of Plenty</p>
+  </div>
+</section>
+</main>
+
+<footer class="dark" style="color:#B9BEC3;font-size:15px">
+  <div class="wrap" style="padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px">
+    <span>© 2026 Truck Dispatch · truckdispatch.co.nz</span>
+    <a href="https://aggregate-dispatch-demo.netlify.app" style="color:#E4E6E8">Live demo</a>
+  </div>
+</footer>
+
+</body>
+</html>
