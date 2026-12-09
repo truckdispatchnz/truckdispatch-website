@@ -29,6 +29,8 @@ p{margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .card{background:#fff;border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:10px}
 .card p{color:#4A4F54;font-size:17px}
+.shot{display:block;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#111418;margin-bottom:6px}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
 .row{display:grid;grid-template-columns:58px minmax(0,1fr) 56px 82px;gap:10px;align-items:center;background:#fff;border-radius:6px;padding:10px 12px}
 .tag{font-weight:600;font-size:13px;text-align:center;border-radius:4px;padding:3px 0}
 .feature{display:flex;gap:14px}
@@ -84,32 +86,40 @@ section{padding:80px 0}
   </div>
 </section>
 
+<section id="video" style="padding-bottom:0">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
+    <h2>See it in 60 seconds</h2>
+    <div style="width:100%;max-width:860px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.18);background:#1C1F22">
+      <iframe src="https://www.youtube-nocookie.com/embed/46NpW3tjOak?rel=0" title="Truck Dispatch: how it works in 60 seconds" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
 <section id="how">
   <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
     <div style="display:flex;flex-direction:column;gap:10px;max-width:720px">
       <h2>From phone call to tonnes report, in four steps</h2>
-      <p class="muted">No more whiteboards, no more retyping the same order in three places, and no chasing drivers for dockets at the end of the day.</p>
+      <p class="muted">Screenshots from the demo (sample data). Tap one to see it full size. No more whiteboards, no more retyping the same order in three places, and no chasing drivers for dockets at the end of the day.</p>
     </div>
     <div class="grid">
-      <div class="card"><span class="cond" style="font-size:40px;line-height:1">01</span><h3 style="font-size:21px">Book it once</h3><p>The office enters the customer, product, tonnes, site and time window. PO numbers are checked as you go.</p></div>
-      <div class="card"><span class="cond" style="font-size:40px;line-height:1">02</span><h3 style="font-size:21px">A suggested truck plan</h3><p>The app suggests how to spread loads across your truck and trailers and 6-wheelers, allowing for loader queues, tight-access sites and driver breaks. Your dispatcher checks it, moves trucks around if needed, and has the final say.</p></div>
-      <div class="card"><span class="cond" style="font-size:40px;line-height:1">03</span><h3 style="font-size:21px">Drivers tick off loads</h3><p>Big buttons on the phone in the cab: tap when it's loaded, tap when it's delivered. The office sees progress as it happens.</p></div>
-      <div class="card"><span class="cond" style="font-size:40px;line-height:1">04</span><h3 style="font-size:21px">End-of-day report</h3><p>Tonnes by product, customer and truck, ready to copy into Excel. The run sheet copies out as plain text too.</p></div>
-    </div>
-    <div style="background:#E4E1D9;border-radius:10px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">
-      <div style="max-width:620px"><h3 style="font-size:24px;margin-bottom:6px">See it for yourself</h3><p class="muted">The demo runs in your browser with sample orders and trucks. Nothing to sign up for.</p></div>
-      <a class="btn btn-dark" href="https://aggregate-dispatch-demo.netlify.app">Open the live demo</a>
+      <div class="card"><a href="step1-booking.jpg" target="_blank" rel="noopener" class="shot"><img src="step1-booking.jpg" alt="Booking screen: a new order with customer, PO, product, tonnes, site and times" loading="lazy"></a><span class="cond" style="font-size:40px;line-height:1">01</span><h3 style="font-size:21px">Book it once</h3><p>The office enters the customer, product, tonnes, site and time window. PO numbers are checked as you go.</p></div>
+      <div class="card"><a href="step2-truck-plan.jpg" target="_blank" rel="noopener" class="shot"><img src="step2-truck-plan.jpg" alt="Dispatch screen: today’s totals and the suggested truck timeline" loading="lazy"></a><span class="cond" style="font-size:40px;line-height:1">02</span><h3 style="font-size:21px">A suggested truck plan</h3><p>The app suggests how to spread loads across your truck and trailers and 6-wheelers, allowing for loader queues, tight-access sites and driver breaks. Your dispatcher checks it, moves trucks around if needed, and has the final say.</p></div>
+      <div class="card"><a href="step3-driver-phone.jpg" target="_blank" rel="noopener" class="shot"><img src="step3-driver-phone.jpg" style="object-position:center bottom" alt="Driver’s phone: next load with big Loaded and Delivered buttons" loading="lazy"></a><span class="cond" style="font-size:40px;line-height:1">03</span><h3 style="font-size:21px">Drivers tick off loads</h3><p>Big buttons on the phone in the cab: tap when it's loaded, tap when it's delivered. The office sees progress as it happens.</p></div>
+      <div class="card"><a href="step4-tonnes-report.jpg" target="_blank" rel="noopener" class="shot"><img src="step4-tonnes-report.jpg" alt="Report: tonnes booked and delivered by product, site, customer and truck" loading="lazy"></a><span class="cond" style="font-size:40px;line-height:1">04</span><h3 style="font-size:21px">End-of-day report</h3><p>Tonnes by product, customer and truck, ready to copy into Excel. The run sheet copies out as plain text too.</p></div>
     </div>
   </div>
 </section>
 
 <section style="background:#fff">
   <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
-    <h2 style="max-width:720px">Made for small NZ firms, not big overseas fleets</h2>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <h2 style="max-width:720px">Made for small NZ firms, not big overseas fleets</h2>
+      <p style="font-size:20px;max-width:720px">Built for NZ quarries and cartage firms, not a general trucking app.</p>
+    </div>
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 36px">
       <div class="feature">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-        <div><h3>Local, in-person setup</h3><p>I come to your yard, set it up around how you already work, and show the office and drivers how to use it.</p></div>
+        <div><h3>Local, in-person setup</h3><p>I set it up with your dispatcher, so it fits how you already work. I come to your yard and show the office and drivers how to use it.</p></div>
       </div>
       <div class="feature">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10.5 18h3"/></svg>
@@ -121,7 +131,7 @@ section{padding:80px 0}
       </div>
       <div class="feature">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1C1F22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
-        <div><h3>Priced for a small yard</h3><p>A one-off setup fee and a monthly subscription, aimed at family quarries, cartage firms and bulk-material yards with 10–40 trucks.</p></div>
+        <div><h3>Priced for a small yard</h3><p>$1,500 + GST one-off setup and training, then $450 + GST a month for up to 40 trucks. Aimed at family quarries, cartage firms and bulk-material yards with 10–40 trucks.</p></div>
       </div>
     </div>
   </div>
@@ -130,9 +140,12 @@ section{padding:80px 0}
 <section id="about">
   <div class="wrap" style="max-width:860px;display:flex;flex-direction:column;gap:16px">
     <p style="font-weight:600;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#5A5F64">Who's behind it</p>
-    <h2>Built by a plant operator, not a software company</h2>
-    <p style="color:#3A3F44">I'm Jeremy Olson, based in Waihi. I spent 10 years at Firth Industries in Waihi and Katikati as a batcher, driver and plant supervisor, running 5 staff and 5 trucks, then 10 years driving trucks at 0800 Movers. I built a planning tool for our plant that my manager shared with the supervisors at five Bay of Plenty plants.</p>
-    <p style="color:#3A3F44">I know what a bad morning looks like: a phone that won't stop, a PO that doesn't match, and trucks queued at the loader. Truck Dispatch is the tool I wanted back then.</p>
+    <div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+      <img src="jeremy-photo.jpg" alt="Jeremy Olson" width="140" height="140" style="width:140px;height:140px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 2px 10px rgba(0,0,0,.15)">
+      <h2 style="flex:1;min-width:240px">Built by a plant operator, not a software company</h2>
+    </div>
+    <p style="color:#3A3F44">I'm Jeremy Olson, based in Waihi. I spent 10 years driving trucks at 0800 Movers, then 10 years at Firth Industries in Waihi and Katikati as a batcher, driver and plant supervisor, running 5 staff and 5 trucks. I built a planning tool for our plant that my manager shared with the supervisors at five Bay of Plenty plants.</p>
+    <p style="color:#3A3F44">I know what a bad morning looks like: a phone that won't stop, a PO that doesn't match, and trucks queued at the plant. Truck Dispatch is the tool I wanted back then.</p>
   </div>
 </section>
 
@@ -140,12 +153,17 @@ section{padding:80px 0}
   <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
     <div style="display:flex;flex-direction:column;gap:10px;max-width:720px">
       <h2>Try it free for 3 weeks</h2>
-      <p style="color:#C9CDD1">Run it on your real orders and see if it saves you time. If it doesn't suit, you walk away.</p>
+      <p style="color:#C9CDD1">I'll come to your yard anywhere in the Waikato, Bay of Plenty or Coromandel. Run it on your real orders and see if it saves you time. If it doesn't suit, you walk away.</p>
     </div>
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
       <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">WEEK 0</span><h3 style="font-size:21px">Set up on site</h3><p>I load in your products, trucks, sites and customers, and walk your office and drivers through it.</p></div>
       <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">WEEKS 1–3</span><h3 style="font-size:21px">Use it every day</h3><p>Book, plan and run your real days on it. I'm a phone call away and make tweaks as you go.</p></div>
-      <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">AFTER</span><h3 style="font-size:21px">Keep it, or don't</h3><p>If it's earning its keep, it's a one-off setup fee plus a monthly subscription. Call or email and I'll give you a price for your yard.</p></div>
+      <div class="step"><span class="cond" style="font-size:22px;color:#F2B705">AFTER</span><h3 style="font-size:21px">Keep it, or don't</h3><p>If it's earning its keep: <b>setup and training, $1,500 + GST</b>, one-off. I load in your trucks, sites, products and customers, and train your dispatcher and drivers on site. <b>Then $450 + GST a month</b> for up to 40 trucks, month to month. You pay nothing if you don't keep it.</p></div>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));border-top:1px solid #3A3F44;padding-top:28px">
+      <div><h3 style="font-size:21px;margin-bottom:6px">No lock-in</h3><p style="color:#C9CDD1">Month to month, no long contract. Give 30 days' notice and you're done.</p></div>
+      <div><h3 style="font-size:21px;margin-bottom:6px">Your data stays yours</h3><p style="color:#C9CDD1">Export your orders and deliveries any time. If you stop, I send you the lot as a spreadsheet, free.</p></div>
+      <div><h3 style="font-size:21px;margin-bottom:6px">Nothing to buy up front</h3><p style="color:#C9CDD1">The 3-week pilot is free. You only pay if you decide to keep it.</p></div>
     </div>
   </div>
 </section>
@@ -153,7 +171,7 @@ section{padding:80px 0}
 <section id="contact">
   <div class="wrap" style="max-width:860px;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
     <h2 style="font-size:48px">Have a yarn about your yard</h2>
-    <p class="muted" style="max-width:600px">Call or email and I'll come out, have a look at how you book and run trucks now, and show you the demo on your own orders.</p>
+    <p class="muted" style="max-width:600px">Call or email and I'll come to your yard, have a look at how you book and run trucks now, and show you the demo on your own orders.</p>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:8px">
       <a class="btn btn-dark" href="tel:+64272319320">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>027 231 9320</a>
@@ -164,7 +182,7 @@ section{padding:80px 0}
       <button type="button" class="copy" data-copy="027 231 9320">Copy phone number</button>
       <button type="button" class="copy" data-copy="jeremy@truckdispatch.co.nz">Copy email address</button>
     </div>
-    <p style="color:#5A5F64;font-size:16px">Jeremy Olson · Waihi, Hauraki · Serving the Waikato and Bay of Plenty</p>
+    <p style="color:#5A5F64;font-size:16px">Jeremy Olson · Waihi, Hauraki · Yard visits across the Waikato, Bay of Plenty and Coromandel</p>
   </div>
 </section>
 </main>
